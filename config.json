@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentdync",
+        "uuid": 2894430,
+        "checksum": "bwavbh"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
